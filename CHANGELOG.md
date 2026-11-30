@@ -1,5 +1,11 @@
 # simple-unconference
 
+## 0.17.7
+
+### Patch Changes
+
+- [`2bf813a`](https://github.com/enyineer/simple-unconference/commit/2bf813acc353cafb31137a91122c02b107b9ff57) - rebuild: refresh base image packages (alpine security fixes)
+
 ## 0.17.6
 
 ### Patch Changes
