@@ -1,5 +1,11 @@
 # simple-unconference
 
+## 0.17.8
+
+### Patch Changes
+
+- [`40950d9`](https://github.com/enyineer/simple-unconference/commit/40950d9d8d2e4e88c78a85855da4f4a298330b46) - fix(ci): include node types in tsconfig so typecheck passes (unblocks release pipeline)
+
 ## 0.17.7
 
 ### Patch Changes
