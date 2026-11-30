@@ -1,6 +1,6 @@
 {
   "name": "simple-unconference",
-  "version": "0.17.8",
+  "version": "0.17.9",
   "module": "src/server/index.ts",
   "type": "module",
   "private": true,
