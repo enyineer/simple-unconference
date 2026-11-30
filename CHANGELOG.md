@@ -1,5 +1,11 @@
 # simple-unconference
 
+## 0.17.10
+
+### Patch Changes
+
+- [`205f36f`](https://github.com/enyineer/simple-unconference/commit/205f36f96bc099cef55483fbf03fd0e254d15ce6) - security: nodemailer 10.6.2 + sharp 0.35.6 (HIGH CVEs)
+
 ## 0.17.9
 
 ### Patch Changes
