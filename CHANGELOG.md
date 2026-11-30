@@ -1,5 +1,11 @@
 # simple-unconference
 
+## 0.17.9
+
+### Patch Changes
+
+- [`841405e`](https://github.com/enyineer/simple-unconference/commit/841405ee3a42950e535f5d89205381a106249d9b) - fix(docker): apk upgrade in base stage so alpine security fixes land in the image
+
 ## 0.17.8
 
 ### Patch Changes
