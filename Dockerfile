@@ -1,6 +1,9 @@
 # syntax=docker/dockerfile:1.7
 
 FROM oven/bun:1-alpine AS base
+# Refresh base OS packages in-build: the upstream bun alpine image lags
+# behind alpine's security updates (openssl/zlib CVEs).
+RUN apk update && apk upgrade --no-cache && rm -rf /var/cache/apk/*
 WORKDIR /app
 
 # Full install (incl. devDeps) so Vite + plugins are available for the
