@@ -1,5 +1,11 @@
 # simple-unconference
 
+## 0.17.11
+
+### Patch Changes
+
+- [`494bf28`](https://github.com/enyineer/simple-unconference/commit/494bf28692f39a298ff0c8a14e0f340991106836) Thanks [@enyineer](https://github.com/enyineer)! - security: refresh lockfile (effect, mysql2, cross-spawn, hono CVEs) + overrides for effect/mysql2
+
 ## 0.17.10
 
 ### Patch Changes
